@@ -2,5 +2,5 @@
 
 ### Content's List:
 * [Deployment](https://github.com/KludgeProg/ppe_django/wiki/Deployment)
-* Installation
+* [Installation](https://github.com/KludgeProg/ppe_django/wiki/Installation)
 * [Architecture](https://github.com/KludgeProg/ppe_django/wiki/Architecture)
