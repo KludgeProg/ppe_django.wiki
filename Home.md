@@ -3,4 +3,4 @@
 ### Content's List:
 * Deployment
 * Installation
-* Architecture
+* [Architecture](https://github.com/KludgeProg/ppe_django/wiki/Architecture)
